@@ -6,14 +6,38 @@
     <style>
         .bg-black{
             background-color: rgb(95, 93, 93);
-            color: aliceblue;
         }
     </style>
 </head>
 <body  class="bg-black">
     <div>
-        <h1 id="title" class="heading">DOM Learning</h1>
-        <p>Lorem ipsum dolor sit amet. <span>yesting yext</span> </p>
+        <h1 id="title" class="heading">DOM Learning </h1>
+        <p id = "text">Lorem ipsum dolor sit amet.<span style = "display: none;">yesting yext</span> </p>
+        
+        <ul>
+            <li class="list-item">Item 1</li>
+            <li class="list-item">Item 2</li>
+            <li class="list-item">Item 3</li>
+            <li class="list-item">Item 4</li>
+        </ul>
     </div>
+
+<!-- This is a simple DOM learning example 
+ we can manipulate the DOM using JavaScript 
+ to select an element in the html we follow the following approach: 
+ The whole program written above in HTML is stated as document
+ to select an element we use methods like getElementById, getElementsByClassName, getElementsByTagName, etc. 
+ example: document.getElementById("title")
+ 
+ DOM consists of nodes and elements
+ nodes are the building blocks of the DOM like text nodes, element nodes, and attribute nodes 
+ eg: document.getElementById("title") here id is the attribute 
+ DOM can be referred in 2 ways NODELIST AND HTMLCOLLECTION
+ Both are similar to arrays but cannot be modified directly like arrays
+ for this we have to convert them to arrays using Array.from() or [...spread] operator 
+ for HTML Collection we use Array.from() or [...spread] operator
+ and for NodeList we use Array.from() or [...spread] operator
+ -->
+
 </body>
 </html>
