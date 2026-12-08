@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .btn{
+            margin: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        #red{
+            background-color: rgb(240, 117, 117);
+        }
+        #green{
+            background-color: rgb(107, 241, 107);
+        }
+        #blue{
+            background-color: rgb(131, 131, 240);
+        }
+        #yellow{
+            background-color: rgb(234, 234, 129);
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Background Color Switcher</h1>
+    </div>
+    <div>
+        <button class = "btn" id = "red">Red</button>
+        <button class = "btn" id = "green">Green</button>
+        <button class = "btn" id = "blue">Blue</button>
+        <button class = "btn" id = "yellow">Yellow</button>
+    </div>
+    <div>
+        <p id = "para"> Try clicking on any one of the above buttons to change the background color!</p>
+    </div>
+</body>
+<script src="colorSwitch.js"></script>
+</html>
