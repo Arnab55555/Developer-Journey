@@ -10,16 +10,16 @@ buttons.forEach(function (button) {
         // console.log(e.target)
         switch(e.target.id){
             case "red":
-                body.style.backgroundColor = "red"
+                body.style.backgroundColor = e.target.id
                 break;
             case "green":
-                body.style.backgroundColor = "green"
+                body.style.backgroundColor = e.target.id
                 break;
             case "blue":
-                body.style.backgroundColor = "blue"
+                body.style.backgroundColor = e.target.id
                 break;
             case "yellow":
-                body.style.backgroundColor = "yellow"
+                body.style.backgroundColor = e.target.id
                 break;
             default:
                 body.style.backgroundColor = "white"
