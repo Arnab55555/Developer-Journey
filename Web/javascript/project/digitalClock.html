@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 90vh;
+            background-color: #677c67;
+        }
+        #header{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 30px;
+        }
+        #time{
+            display: flex;
+            flex-direction: column;
+            border: 2px solid black;
+            border-radius: 5px;
+            border-color: black;
+            margin: 40px;
+            padding: 20px;
+            background-color: rgb(40, 38, 49);
+            color: white;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="header"></div>
+    <div id="main">
+        <label class="lable" id="header">Current Local Time</label>
+        <span class="span" id="time"></span>
+    </div>
+    <div id="footer"></div>
+</body>
+<script src="digitalClock.js"></script>
+</html>
