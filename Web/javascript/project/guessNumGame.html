@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            background-color: #123458;
+        }
+        header{
+            text-align: center;
+        }
+        h1{
+            text-align: center;
+            color: #85C79A
+        }
+        h2{
+            text-align: center;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #85C79A
+        }
+        .h3{
+            margin: 10px;
+            text-align: center;
+        }
+        #label-heading{
+            text-align: center;
+            margin: 10px;
+            padding:10px;
+            font-size: 40px;
+            color: #EDF7BD;
+        }
+        p{
+            font-size: 20px;
+            text-align: center;
+        }
+        input{
+            border-radius: 5px;
+            margin-bottom: 20px;
+            height: 30px;
+        }
+        button{
+            margin: 20px;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: #77b5c5;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        #attemptHeading{
+            margin-top: 20px;
+            padding: 10px;
+        }
+        input{
+            text-align: center;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>NUMBER GUESSING GAME</h1>
+    </header>
+    <main>
+        <form>
+            <h2>Try and gues a random number between 1 and 100.</h2>
+            <p>You have 10 attempts to guess the right number.</p>
+
+            <label for="guessNumber" class="label" id="label-heading">Guess a Number</label>
+            <input type="text" id="guessNumber" name="guessNumber">
+
+            <button type="submit" class="button" id="guessButton">Submit Your Guess</button>
+
+            <h3 class="h3" id="previousGuess">Previous Guesses: <span class="span" id="guess"></span></h3>
+            <h3 class="h3" id="guessHeading">Total Guess Remaining: <span class="span" id="guessRemaining"></span></h3>
+
+            <p class="p" id="message"></p>
+
+        </form>
+    </main>
+    <footer></footer>
+</body>
+<script src="guessNumGame.js"></script>
+</html>
