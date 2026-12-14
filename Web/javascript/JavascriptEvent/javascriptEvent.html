@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background-color: #414141;
+    }
+</style>
+<body>
+    <header></header>
+    <main>
+        <div class="images">
+            <ul>
+                <li>
+                    <img id="house" width="150cm" height="150cm" src="https://images.unsplash.com/photo-1796832944374-49421facdeb1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+                </li>
+                <li>
+                    <img id="skyScrapper" width="150cm" height="150cm" src="https://images.unsplash.com/photo-1789758385692-a1cbfb57417e?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D">
+                </li>
+                <li>
+                    <img id="hills" width="150cm" height="150cm" src="https://images.unsplash.com/photo-1796651737532-66e278a01ddb?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D">
+                </li>
+                <li>
+                    <img id="australia" width="150cm" height="150cm" src="https://images.unsplash.com/photo-1789758490778-78e757c7f28f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDE%3D">
+                </li>
+                <li><a style="color:aqua" id="google" href="https://www.google.com/">Google.com</a></li>
+            </ul>
+        </div>
+    </main>
+    <footer></footer>
+</body>
+<script>
+
+    // onclick provides less features
+    // document.querySelector("#house").onclick = function(){
+    //     alert("Clicked on House image")
+    // }
+
+    // other methods used previously
+    // attachEvent()
+    // jQuery - on
+
+    // document.querySelector("#hills").addEventListener('click', function (){
+    //     alert("Clicked the hill image")
+    // },false)
+
+    //event that needs to be learned are: type, timestap, preventDefault, target, toElement, srcElement, currentTarget, clientX, clientY, screenX, screenY, altkey, ctrlkey, shiftkey keyCode
+
+    // document.querySelector("#skyScrapper").addEventListener('click', function (e){
+    //     console.log(e)
+    // }, false)
+
+    // In the above code e represent event object, which is used for working on the events.
+
+    // Event Propogation - 2 ways Event Bubbling and Event Capturing
+    // By default Event Bubbling occurs that is false
+    //Event capturing happens using true keyword
+
+    // --Event Bubbling
+    // document.querySelector(".images").addEventListener('click', function (e){
+    //     console.log('Click in the UL')
+    // }, false)
+
+    // document.querySelector("#hills").addEventListener('click', function (e){
+    //     console.log('Clicked on the hill image')
+    //     e.stopPropagation()
+    // }, false)
+
+
+    //  --Event capturing
+    // document.querySelector(".images").addEventListener('click', function (e){
+    //     console.log('Click in the UL')
+    // }, true)
+
+    // document.querySelector("#hills").addEventListener('click', function (e){
+    //     console.log('Clicked on the hill image')
+    // }, true)
+
+    // document.getElementById('google').addEventListener('click', function(e){
+    //     console.log('Clicked on google link')
+    //     e.preventDefault()
+    //     e.stopPropagation()
+    // }, false)
+
+    document.querySelector('.images').addEventListener('click', function(e){
+        console.log(e.target)
+        console.log(e.target.parentNode)
+        elementToRemove = e.target.parentNode
+        elementToRemove.remove()
+        //Other way to remove an element for the list
+        // elementToRemove.parentNode.removeChild(elementToRemove)
+    }, false)
+
+
+</script>
+</html>
